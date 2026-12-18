@@ -1,14 +1,20 @@
-"""One-line entry: the funniest excuse for being late to work.
+"""One-line excuse for being late.
 
-Prints exactly one line, as the bounty asks.
+Prints a single, hopefully funny, excuse to the terminal.
+No dependencies, no arguments, just run it.
 """
 
-LINE = "My alarm rang at seven, I asked for five more minutes, and it apparently heard 'see you at lunch.'"
+
+def excuse() -> str:
+    """Return the excuse of the day."""
+    return (
+        "Sorry I'm late - my alarm clock demanded overtime pay, "
+        "so my pillow had to negotiate its release."
+    )
 
 
 def main() -> None:
-    """Print the entry line."""
-    print(LINE)
+    print(excuse())
 
 
 if __name__ == "__main__":
